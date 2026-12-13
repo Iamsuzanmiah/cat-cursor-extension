@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Fiverr Neko Cat Keeper",
+  "version": "5.0.0",
+  "description": "A large animated cat enters and walks around the full Fiverr screen after 5 minutes.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.fiverr.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "assets/neko1.webm",
+        "assets/neko04-enter.webm"
+      ],
+      "matches": [
+        "https://*.fiverr.com/*"
+      ]
+    }
+  ]
+}
